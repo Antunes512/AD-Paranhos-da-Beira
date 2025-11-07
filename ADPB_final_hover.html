@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="" href="">
+  <title>ADPB - Associação Desportiva Paranhos da Beira</title>  
+  <style>
+    /* Cores principais */
+    :root {
+      --verde: #008037;
+      --amarelo: #ffd700;
+      --branco: #ffffff;
+      --cinza: #f4f4f4;
+      --texto: #333333;
+    }
+
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--cinza);
+      color: var(--texto);
+    }
+
+    header {
+      background-color: var(--verde);
+      color: var(--branco);
+      text-align: center;
+      padding: 20px 0;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    header img {
+      height: 50px;
+      width: auto;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    nav {
+      background-color: var(--amarelo);
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 10px 0;
+      font-weight: bold;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--verde);
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--texto);
+    }
+
+    main {
+      padding: 40px 20px;
+      text-align: center;
+      background: var(--branco);
+    }
+
+    .hero {
+      background-image: linear-gradient(rgba(0, 128, 55, 0.7), rgba(0, 128, 55, 0.7)), url('https://scontent-lis1-1.xx.fbcdn.net/v/t39.30808-6/555685335_1430923789043659_7673782565660417155_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jkSah3k1oq8Q7kNvwEaEj1E&_nc_oc=AdkdzWmt5_b6g7eltXOSxP9WjzpL_Xp1PoXOmOsZ_7-VfKwIaNzuqhF481TQeaY3lY8&_nc_zt=23&_nc_ht=scontent-lis1-1.xx&_nc_gid=Xm0Hr1W3PqHjd2hPF_fa9Q&oh=00_AfjNWTVrsUQYPwwfGolNwcsM81S6g6S-FXpPld6aGVocpA&oe=69127FA7');
+      background-size: cover;
+      background-position: center;
+      color: var(--branco);
+      padding: 100px 20px;
+      border-radius: 8px;
+    }
+
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+    }
+
+    section {
+      margin-top: 40px;
+    }
+
+    .equipa-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .jogador {
+      text-align: center;
+    }
+
+    .jogador img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .jogador p {
+      margin: 10px 0 0 0;
+      font-weight: bold;
+      color: var(--verde);
+    }
+
+    footer {
+      background-color: var(--verde);
+      color: var(--branco);
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    .social a {
+      color: var(--amarelo);
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    .social a:hover {
+      color: var(--branco);
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .hero h2 {
+        font-size: 1.8em;
+      }
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      header img {
+        height: 40px;
+      }
+      header h1 {
+        font-size: 1.5em;
+      }
+      .equipa-gallery {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      }
+    }
+  
+/* Animação ao passar o rato por cima das imagens dos jogadores */
+.jogador img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+.jogador:hover img {
+  transform: scale(1.08);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  filter: brightness(1.1);
+}
+
+</style>
+</head>
+<body>
+  <header>
+    <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436066570592850060/image-removebg-preview_3.png?ex=690e40b7&is=690cef37&hm=e15bb7fabfea43945c41b4972ad1025509f36959deecdb0ea26a3b9ed1902a59&" alt="Logo ADPB">
+    <h1>ADPB - Associação Desportiva Paranhos da Beira</h1>
+  </header>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#equipa">Equipa</a>
+     <a href="#Próximo Jogo da Liga">Jogos</a>
+    <a href="#noticias">Notícias</a>
+    <a href="#contactos">Contactos</a>
+  </nav>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h2>Bem-vindo à ADPB!</h2>
+      <p>Orgulho, dedicação e paixão pelo futebol em Paranhos da Beira.</p>
+    </section>
+
+    <section id="equipa">
+      <h2>Equipa Principal</h2>
+      <p>Conhece os nossos jogadores e equipa técnica.</p>
+      <div class="equipa-gallery">
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069921238028318/image.png?ex=690e43d6&is=690cf256&hm=1e28cdba45a099425b9e52c66e5b315295ed1f9bae25bc9aa78566c1016b9c88&" alt="Claudio">
+          <p>Cláudio</p>
+
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069213943889960/image.png?ex=690e432d&is=690cf1ad&hm=7cae869b0d3a8f33cb66d35b9179871646fc667d5bc8cfd3aa9bf6e07e156b7f&" alt="Tiago">
+          <p>Tiago</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069856805126277/image.png?ex=690e43c6&is=690cf246&hm=6c19fced7def33dcef28a0119c30fa8748c492114a2b01da30b6282c59756684&" alt="Marco">
+          <p>Marco</p>
+        </div>
+        <div class="jogador">
+          <img src="https://via.placeholder.com/150x150?text=Rafael+Pinto" alt="Rafael Pinto">
+          <p>Rafael Pinto</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069417560703006/image.png?ex=690e435e&is=690cf1de&hm=d031bc015625a38561080c8a0990ac25a4fd1d310a8b658fbaf022827de6e77e&" alt="Pedro">
+          <p>Pedro</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436070707829145731/image.png?ex=690e4491&is=690cf311&hm=3068ef72ae763b8aa3838a07b4e6b2980814428bd80971941fe7e54512471fc0&" alt="Pantoja">
+          <p>Pantoja</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069725712023755/image.png?ex=690e43a7&is=690cf227&hm=cbbd818b16929fbf10a2ca19a7b58e3203c33536c0d2b16ab1549ea0e1b08cad&" alt="Tanaka">
+          <p>Tanaka</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069635794538577/image.png?ex=690e4392&is=690cf212&hm=7bf2dd203e19dfe7d33e7b4947f28bcc6ddb8031625cbe35ae61a603798916f3&" alt="Ivo">
+          <p>Ivo</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069508090695843/image.png?ex=690e4373&is=690cf1f3&hm=5919145cc5488b7bedfe0b062b8d3420cd29bc536d87f555900baced406add23&" alt="Estefano">
+          <p>Estefano</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436070971554529350/image.png?ex=690e44d0&is=690cf350&hm=7f457173a25ca5600f9f2cd4b7073fa95ffab18f22cb914adab95df630c836d5&" alt="João">
+          <p>João</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069303366586368/image.png?ex=690e4342&is=690cf1c2&hm=34663a067e2ca5b4eb8d2cfb972fcee08a238109e962ee9b76ddf16b52bd05ad&" alt="Rui">
+          <p>Rui</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436071774172483625/image.png?ex=690e458f&is=690cf40f&hm=5e3a48b1037038108227caffa299e3d48ce81815e76c705ac8cb5bad1d1cae10&" alt="Carlos">
+          <p>Carlos</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436068758383886496/image.png?ex=690e42c0&is=690cf140&hm=e65c88faa0bf54f2c810c1743148a872e16755fe4dbe2316e00430b144ea820a&" alt="Filipe">
+          <p>Filipe</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436086311076233236/Design_sem_nome.png?ex=690e5319&is=690d0199&hm=bc03a3a5dd051ce103118503348f1f4f86bcea61bcc8164aae44290b3d1dee99&" alt="Por anunciar">
+          <p>Por Anunciar</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436086311076233236/Design_sem_nome.png?ex=690e5319&is=690d0199&hm=bc03a3a5dd051ce103118503348f1f4f86bcea61bcc8164aae44290b3d1dee99&" alt="Por anunciar">
+          <p>Por Anunciar</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436086311076233236/Design_sem_nome.png?ex=690e5319&is=690d0199&hm=bc03a3a5dd051ce103118503348f1f4f86bcea61bcc8164aae44290b3d1dee99&" alt="Por anunciar">
+          <p>Por Anunciar</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436086311076233236/Design_sem_nome.png?ex=690e5319&is=690d0199&hm=bc03a3a5dd051ce103118503348f1f4f86bcea61bcc8164aae44290b3d1dee99&" alt="Por anunciar">
+          <p>Por Anunciar</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069020926218300/image.png?ex=690e42ff&is=690cf17f&hm=95e0527a1e10884c268ffdd9cb56225bf4262645370b5028f693e53cba60e2cc&" alt="Gonçalo">
+          <p>Gonçalo</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436086311076233236/Design_sem_nome.png?ex=690e5319&is=690d0199&hm=bc03a3a5dd051ce103118503348f1f4f86bcea61bcc8164aae44290b3d1dee99&" alt="Por anunciar">
+          <p>Por Anunciar</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069142561034355/image.png?ex=690e431c&is=690cf19c&hm=8fce7361734de59d2e44eb570d617d2297cf84fa78b7153d3ed1a9086c6edca7&" alt="Rodrigo">
+          <p>Rodrigo</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069819018514607/image.png?ex=690e43bd&is=690cf23d&hm=dd3c064d2f8f74022dbbadc44ee046b1462954ddc0cea5a4681f1e2b0f9c7ab6&" alt="Jorge">
+          <p>Jorge</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436068920619700264/image.png?ex=690e42e7&is=690cf167&hm=16710a78285242ac182a31c9fae351c0ea962dbad57eabaf94c778cb22066811&" alt="João">
+          <p>João</p>
+        </div>
+        <div class="jogador">
+          <img src="https://cdn.discordapp.com/attachments/1436068909186023596/1436069792481149098/image.png?ex=690e43b7&is=690cf237&hm=111488e72efee34b97376b9c4ebe964dc4007978019a3890e693b704aaca5821&" alt="Walmir">
+          <p>Walmir</p>
+        </div>
+      </div>
+    </section>
+
+
+<section id="jogos">
+  <h2>Próximo Jogo da Liga</h2>
+  
+  <div class="calendario-jogo" style="display: flex; align-items: center; justify-content: center; gap: 30px; margin-top: 20px; font-family: 'Poppins', sans-serif; color: var(--texto); background-color: #f0f0f0; padding: 20px 25px; border-radius: 12px;">
+    <div class="time-casa" style="display: flex; align-items: center; gap: 14px; font-weight: bold; color: var(--Preto);">
+      <img src="https://www.zerozero.pt/img/logos/equipas/77569_imgbank_1741797949.png" alt="Simbolo equipa" style="height: 50px;">
+      <span>GD Vasco da Gama Candosa</span>
+    </div>
+    <div style="font-weight: bold; color: var(--texto); font-size: 1em;">VS</div>
+    <div class="time-visitante" style="display: flex; align-items: center; gap: 20px; font-weight: bold; color: var(--preto);">
+      <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436066570592850060/image-removebg-preview_3.png?ex=690e40b7&is=690cef37&hm=e15bb7fabfea43945c41b4972ad1025509f36959deecdb0ea26a3b9ed1902a59&" alt="Simbolo Equipa" style="height: 50px;">
+      <span>AD Paranhos</span>
+    </div>
+    <div class="detalhes-jogo" style="margin-left: 40px; text-align: right; font-weight: 600; color: var(--texto);">
+      <div style="font-weight: bold; font-size: 1.1em; color: black;">09 NOV 2025 - 15:00</div>
+      <div style="color: gray; font-weight: normal;">Liga Inatel Coimbra<br>JORNADA 2</div>
+    </div>
+  </div>
+</section>
+
+<section id="jogos">
+  <h2>Próximo Jogo da Taça</h2>
+  
+  <div class="calendario-jogo" style="display: flex; align-items: center; justify-content: center; gap: 30px; margin-top: 20px; font-family: 'Poppins', sans-serif; color: var(--texto); background-color: #f0f0f0; padding: 20px 25px; border-radius: 12px;">
+    <div class="time-casa" style="display: flex; align-items: center; gap: 14px; font-weight: bold; color: var(--Preto);">
+      <img src="https://cdn.discordapp.com/attachments/966404843856085102/1436066570592850060/image-removebg-preview_3.png?ex=690e40b7&is=690cef37&hm=e15bb7fabfea43945c41b4972ad1025509f36959deecdb0ea26a3b9ed1902a59&" alt="Simbolo equipa" style="height: 50px;">
+      <span>AD Paranhos </span>
+    </div>
+    <div style="font-weight: bold; color: var(--texto); font-size: 1em;">VS</div>
+    <div class="time-visitante" style="display: flex; align-items: center; gap: 20px; font-weight: bold; color: var(--preto);">
+      <img src="https://cdn.discordapp.com/attachments/1366876177821732977/1436097185207812349/WNVaJgAAAAZJREFUAwDCqU7ygcbatwAAAABJRU5ErkJggg.png?ex=690e5d3a&is=690d0bba&hm=94d86f8a962c24d1cd18e07b8e9e0be81df8a174b76b4e195f994fc572fa7384&" alt="Simbolo Equipa" style="height: 50px;">
+      <span>GD Sangianense</span>
+    </div>
+    <div class="detalhes-jogo" style="margin-left: 40px; text-align: right; font-weight: 600; color: var(--texto);">
+      <div style="font-weight: bold; font-size: 1.1em; color: black;">23 NOV 2025 - 15:00</div>
+      <div style="color: gray; font-weight: normal;">Taça Inatel Coimbra<br>JORNADA 1</div>
+    </div>
+  </div>
+</section>
+
+  
+</section>
+
+
+
+    <section id="noticias">
+      <h2>Notícias</h2>
+      <p>Fica a par das últimas novidades da ADPB.</p>
+      <img src="https://seiadigital.pt/wp-content/uploads/2025/11/CCR-Vila-Verde_jogo-em-Paranhos-da-Beira.jpg" alt="Jogo" style="height: 350px;">
+    </section>
+    <section id="noticias">
+      <a href="https://seiadigital.pt/2025/11/04/vila-verde-vence-derby-concelhio-frente-a-paranhos-da-beira/">Vila Verde vence derby concelhio frente a Paranhos da Beira</a>
+
+    <section id="contactos">
+      <h2>Contactos</h2>
+      <p>Email: <a href="ivocorreia08@gmail.com">ivocorreia08@gmail.com</a></p>
+      <p>Telemovel: <a href="965573135">965573135</a></p>
+      <p>Morada: Paranhos da Beira, Seia - R. da Alagoa, 6270-133 - Portugal</p>
+    </section>
+  </main>
+
+  <footer>
+    <p> ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ Principais Patrocinadores ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+    </p>
+    <div class="social">
+      <a href="https://web.facebook.com/adparanhos?locale=pt_PT">F</a> |
+      <a href="https://www.instagram.com/adparanhos1976">I</a> |
+      <a href="#">Y</a>
+
+       <footer>
+    <p>&copy; 2025 ADPB - AD Paranhos da Beira     
+    </p>
+    <div class="social">
+      <a href="https://web.facebook.com/adparanhos?locale=pt_PT">Facebook</a> |
+      <a href="https://www.instagram.com/adparanhos1976">Instagram</a> |
+      <a href="#">YouTube🚫</a>
+
+    
+    </div>
+  </footer>
+
+  <!-- Painel de informações do jogador (injetado pelo assistant) -->
+  <style>
+    /* painel styles (inseridos) */
+    .painel {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.6);
+      animation: fadeIn 0.25s ease;
+    }
+    .painel-conteudo {
+      background-color: white;
+      margin: 6% auto;
+      padding: 18px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 520px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+      animation: slideUp 0.3s ease;
+    }
+    .painel-conteudo img { width: 220px; border-radius: 8px; margin-bottom: 14px; max-width: 100%; height: auto; }
+    .fechar { position: absolute; right: 14px; top: 8px; font-size: 28px; color: #555; cursor: pointer; }
+    .fechar:hover { color: #000; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes slideUp { from { transform: translateY(30px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+  
+/* Animação ao passar o rato por cima das imagens dos jogadores */
+.jogador img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+.jogador:hover img {
+  transform: scale(1.08);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  filter: brightness(1.1);
+}
+
+</style>
+
+  <div id="painel" class="painel" aria-hidden="true">
+    <div class="painel-conteudo" role="dialog" aria-modal="true" aria-labelledby="painel-nome">
+      <span class="fechar" id="painel-fechar" aria-label="Fechar">&times;</span>
+      <h2 id="painel-nome"></h2>
+      <img id="painel-imagem" src="" alt="">
+      <p id="painel-descricao"></p>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      // Attach click behavior to every image inside .jogador (players and staff)
+      function openPainel(nome, src, descricao) {
+        document.getElementById('painel-nome').textContent = nome || '';
+        var img = document.getElementById('painel-imagem');
+        img.src = src || '';
+        img.alt = nome || '';
+        document.getElementById('painel-descricao').textContent = descricao || ('Informações sobre ' + nome + ' brevemente disponíveis.');
+        var painel = document.getElementById('painel');
+        painel.style.display = 'block';
+        painel.setAttribute('aria-hidden', 'false');
+        // prevent body scroll while modal open
+        document.body.style.overflow = 'hidden';
+      }
+      function closePainel() {
+        var painel = document.getElementById('painel');
+        painel.style.display = 'none';
+        painel.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      // Make sure .jogador elements are clickable and have pointer cursor
+      document.querySelectorAll('.jogador').forEach(function(j){
+        j.style.cursor = 'pointer';
+        var nomeEl = j.querySelector('p');
+        var imgEl = j.querySelector('img');
+        var nome = nomeEl ? nomeEl.textContent.trim() : '';
+        var src = imgEl ? imgEl.src : '';
+        var descricao = j.dataset.descricao || ''; // if user later adds data-descricao attributes
+        j.addEventListener('click', function(e){
+          // if the click target is a link, ignore
+          if (e.target && e.target.tagName === 'A') return;
+          openPainel(nome, src, descricao);
+        });
+      });
+
+      // Close handlers
+      document.getElementById('painel-fechar').addEventListener('click', closePainel);
+      document.getElementById('painel').addEventListener('click', function(e){
+        if (e.target === this) closePainel();
+      });
+      // Close on Escape
+      document.addEventListener('keydown', function(e){
+        if (e.key === 'Escape') {
+          var painel = document.getElementById('painel');
+          if (painel && painel.style.display === 'block') closePainel();
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
